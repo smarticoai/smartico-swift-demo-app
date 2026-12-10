@@ -168,7 +168,7 @@ source files), and commit both.
 
 The SDK comes from GitHub
 ([`smarticoai/smartico-swift-sdk`](https://github.com/smarticoai/smartico-swift-sdk),
-`from: 0.1.0` in `project.yml`), pinned to an exact tag by the committed
+`from: 0.1.1` in `project.yml`), pinned to an exact tag by the committed
 `Package.resolved` — SDK releases are git tags, so that pin is what ties the
 demo to a given SDK. Bump it to move to a newer one (Xcode: **File → Packages →
 Update to Latest Package Versions**, then commit `Package.resolved`).
@@ -233,7 +233,7 @@ develop against a local checkout instead, replace the two lines in
 ```yaml
   SmarticoPublicAPI:
     url: https://github.com/smarticoai/smartico-swift-sdk
-    from: 0.1.0
+    from: 0.1.1
 ```
 
 with
@@ -319,7 +319,7 @@ production operators compute it on their backend).
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/smarticoai/smartico-swift-sdk", from: "0.1.0"),
+    .package(url: "https://github.com/smarticoai/smartico-swift-sdk", from: "0.1.1"),
 ],
 targets: [
     .target(name: "MyApp", dependencies: [

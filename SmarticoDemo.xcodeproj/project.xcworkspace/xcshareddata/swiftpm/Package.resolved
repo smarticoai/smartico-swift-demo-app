@@ -78,8 +78,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/smarticoai/smartico-swift-sdk",
       "state" : {
-        "revision" : "15da1db6bf5b8c8b126d597780cc0e8da1c51d26",
-        "version" : "0.1.0"
+        "revision" : "a1f59dc7b96c0752f556a383efe297ede0b1c4c0",
+        "version" : "0.1.1"
       }
     }
   ],

@@ -16,7 +16,7 @@ struct MiniGamesScreen: View {
             // MatchX and quizzes are separate experiences, not SAW mini-games —
             // the widget renders them differently, so they stay out of this list.
             load: {
-                let all = try await Smartico.api.getMiniGames()
+                let all = try await Smartico.api.getMiniGames(only_visible: true)
                 let games = all.filter { !EXCLUDED_MINIGAMES.contains($0.saw_game_type ?? "") }
                 demoLog("mini-games: getMiniGames → \(all.count) templates, \(games.count) listed: " + games.map { "\($0.id ?? 0) \($0.saw_game_type ?? "?")/\($0.saw_buyin_type ?? "?")" }.joined(separator: ", "))
                 return games

@@ -20,7 +20,7 @@ packages:
   # and run `xcodegen generate` — edits are then picked up on the next build.
   SmarticoPublicAPI:
     url: https://github.com/smarticoai/smartico-swift-sdk
-    from: 0.1.0
+    from: 0.1.1
   GoogleSignIn:
     url: https://github.com/google/GoogleSignIn-iOS
     from: 8.0.0
@@ -43,8 +43,8 @@ targets:
       path: SmarticoDemo/Resources/Info.plist
       properties:
         CFBundleDisplayName: Fakebet
-        CFBundleShortVersionString: "1.0"
-        CFBundleVersion: "1"
+        CFBundleShortVersionString: "1.0.1"
+        CFBundleVersion: "2"
         LSRequiresIPhoneOS: true
         UILaunchScreen:
           UIColorName: LaunchBackground
